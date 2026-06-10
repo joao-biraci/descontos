@@ -1,0 +1,24 @@
+let lista_compras = [100, 200, 150];
+
+function desconto(lista_de_compras) {
+    let soma_compras = 0;
+    
+    for (let i = 0; i < lista_de_compras.length; i++) {
+        soma_compras += lista_de_compras[i];
+    }
+    
+    if (soma_compras > 200) {
+        let valorDesconto = soma_compras * 5 / 100;
+        let totalComDesconto = soma_compras - valorDesconto;
+        
+        console.log("O desconto é aplicável!");
+        console.log("Total sem desconto: R$ " + soma_compras);
+        console.log("Desconto (5%): R$ " + valorDesconto);
+        console.log("Total com desconto: R$ " + totalComDesconto);
+    } else {
+        console.log("O desconto não é aplicável");
+        console.log("Total: R$ " + soma_compras);
+    }
+}
+
+desconto(lista_compras);
